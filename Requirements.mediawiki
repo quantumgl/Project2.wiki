@@ -1,10 +1,10 @@
 Req List
 
 Social Media Integration for Login Authentication:
-   Facebook
-   Google Email
-Microsoft Email
-Twitter
+    Facebook
+    Google Email
+    Microsoft Email
+    Twitter
 
 
 Main Actors
