@@ -4,8 +4,16 @@ What we're usually doing
         * Data Logic 
         * GitHub Manager 
         * Assigning Tasks
+
+    2. Esteban: 
+        * API Design
+
+    3. Brian: 
+        * UI Data Logic
+        * API Consuming
+        * Documentation
         * Team Communication
-        
-    2. Esteban: client and server side comm
-    3. Brian: UI Logic, client and server side comm
-    4. Guillermo: UI Logic 
+
+    4. Guillermo: 
+        * UI Design
+        * Social Media Integration Login
