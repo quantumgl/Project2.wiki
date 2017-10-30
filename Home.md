@@ -8,3 +8,5 @@ Features
 
 - Provide a preview of another players journey
 - Constant view of friends or any players progress through intuitive UI
+
+https://github.com/quantumgl/Project2/wiki/Contributors
