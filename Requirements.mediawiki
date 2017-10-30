@@ -6,7 +6,6 @@ Social Media Integration for Login Authentication:
     Microsoft Email
     Twitter
 
-
 Main Actors
     Player(User): Can play games on the site
     Administrator: Can remove any actor or content from the site
