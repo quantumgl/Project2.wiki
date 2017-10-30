@@ -1,6 +1,6 @@
 What we're usually doing
 
-*Andres(Team Leader):
-*Esteban: client and server side comm
-*Brian: UI Logic, client and server side comm
-*Guillermo: UI Logic 
+1Andres(Team Leader):
+2Esteban: client and server side comm
+3Brian: UI Logic, client and server side comm
+4Guillermo: UI Logic 
