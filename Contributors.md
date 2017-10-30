@@ -1,11 +1,11 @@
 What we're usually doing
 
-    Andres(Team Leader): 
+    1. Andres(Team Leader): 
         * Data Logic 
         * GitHub Manager 
         * Assigning Tasks
         * Team Communication
         
-    Esteban: client and server side comm
-    Brian: UI Logic, client and server side comm
-    Guillermo: UI Logic 
+    2. Esteban: client and server side comm
+    3. Brian: UI Logic, client and server side comm
+    4. Guillermo: UI Logic 
